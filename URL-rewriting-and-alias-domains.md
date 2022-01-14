@@ -15,6 +15,6 @@ An alias comes similar to this: _xxxxxxxx.rebrandly.cc_.
 The middleware will then re-write the incoming HTTP request:
 1) Replace the domain name with the alias domain
 2) Enforce HTTPS protocol (force port 443 if any other port was specified)
-3) Preserve all other URL components so that they make appearance in the rewritten URL
+3) Preserve all other URL components (except URL Fragment/Anchor, which is not available on server side) so that they make appearance in the rewritten URL
 
 and will return the client a HTTP 302 Response (Temporary Redirect) having as Location header the rewritten URL.
